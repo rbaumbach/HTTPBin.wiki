@@ -24,4 +24,4 @@ Swift Version
 
 1. Update Swift version on badge in `README.md`
 2. Update Swift version in `Package.swift`
-3. Update Swift version in `Utensils.podspec`
+3. Update Swift version in `HTTPBin.podspec`
