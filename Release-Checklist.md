@@ -11,7 +11,7 @@ Moocher Version:
 Dependencies
 
 1. Update `spec.dependency 'Utensils'` version in `HTTPBin.podspec`
-2. Update `Utensils` `from` version in `Package.swift`
+2. Update `HTTPBin` `from` version in `Package.swift`
 
 iOS Deployment Target
 
